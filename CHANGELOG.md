@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Switch npm publishing workflow to OIDC Trusted Publishing only (remove `NPM_TOKEN` fallback).
+
 ## 0.1.1
 
 - Document installing from npm (`pi install npm:pi-skill-recall`) in README.
