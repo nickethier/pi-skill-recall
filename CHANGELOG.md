@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Document installing from npm (`pi install npm:pi-skill-recall`) in README.
+- Update GitHub Actions workflows to `actions/checkout@v7` and `actions/setup-node@v7`.
+
 ## 0.1.0
 
 - Initial standalone release of `pi-skill-recall`:

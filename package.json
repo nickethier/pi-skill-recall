@@ -1,6 +1,6 @@
 {
   "name": "pi-skill-recall",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pi extension that loads global skills on demand via BM25 search instead of injecting the full catalog into every system prompt.",
   "type": "module",
   "license": "MIT",
