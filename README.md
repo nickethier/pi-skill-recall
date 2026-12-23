@@ -37,7 +37,13 @@ fixed skill set, preserving prompt caching.
 
 ## Install
 
-Install as a Pi package:
+Install from npm:
+
+```bash
+pi install npm:pi-skill-recall
+```
+
+Or install directly from git:
 
 ```bash
 pi install git:github.com/nickethier/pi-skill-recall
@@ -46,7 +52,7 @@ pi install git:github.com/nickethier/pi-skill-recall
 Or try it for a single invocation without installing:
 
 ```bash
-pi -e /path/to/pi-skill-recall
+pi -e npm:pi-skill-recall
 ```
 
 ## Config
