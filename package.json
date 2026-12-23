@@ -34,7 +34,8 @@
   ],
   "scripts": {
     "test": "node --test src/*.test.mjs",
-    "typecheck": "tsc --noEmit -p tsconfig.json"
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "npm test && npm run typecheck"
   },
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",
