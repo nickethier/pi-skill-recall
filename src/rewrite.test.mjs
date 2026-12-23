@@ -47,3 +47,15 @@ test("descriptions are XML-escaped", () => {
 	assert.ok(out.includes("a &amp; b &lt;c&gt;"));
 	assert.ok(!out.includes("a & b <c>"));
 });
+
+test("preserves literal JavaScript replacement markers in skill metadata", () => {
+	const always = [s("replacement-syntax", "JavaScript replacement markers: $& and $$", "/skills/$$/SKILL.md")];
+	const recalled = [s("recall-$$")];
+	const rendered = renderSkillsBlock(always, recalled);
+	assert.ok(rendered.includes("<description>JavaScript replacement markers: $&amp; and $$</description>"));
+	assert.ok(rendered.includes("<location>/skills/$$/SKILL.md</location>"));
+	assert.ok(rendered.includes("recall-$$"));
+	const out = rewriteSystemPrompt(PROMPT, always, recalled);
+	assert.equal(out, "You are pi.\n\n" + rendered + "\n\nCurrent working directory: /tmp");
+	assert.ok(!out.includes("<name>old</name>"));
+});

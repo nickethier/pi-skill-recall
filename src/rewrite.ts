@@ -49,5 +49,5 @@ export function rewriteSystemPrompt(
 	recalled: SkillInfo[],
 ): string {
 	if (!SKILLS_BLOCK_RE.test(prompt)) return prompt;
-	return prompt.replace(SKILLS_BLOCK_RE, renderSkillsBlock(always, recalled));
+	return prompt.replace(SKILLS_BLOCK_RE, () => renderSkillsBlock(always, recalled));
 }
